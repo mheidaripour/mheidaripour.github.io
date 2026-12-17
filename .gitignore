@@ -55,3 +55,8 @@ tmp/
 temp/
 
 /old
+
+# Local events and blog drafts
+/events/
+/blog/
+/site-pages.css
