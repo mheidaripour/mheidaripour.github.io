@@ -42,6 +42,11 @@
     font-weight: 700;
 }
 
+.event-sidebar ul + .event-sidebar-category {
+    padding-top: 0.625rem;
+    border-top: 1px solid #b9c7d4;
+}
+
 .event-sidebar ul {
     margin: 0;
     padding: 0;
@@ -87,7 +92,7 @@
     }
 
     .home-page-layout .event-sidebar {
-        margin-inline-start: -0.25rem;
+        margin-inline-start: -0.5rem;
         padding-top: var(--profile-heading-offset, 1.5rem);
     }
 
@@ -101,8 +106,8 @@
     }
 }
 
-@media (min-width: 82rem) {
+@media (min-width: 83rem) {
     .home-page-layout .event-sidebar {
-        margin-inline-start: -0.75rem;
+        margin-inline-start: -1.5rem;
     }
 }
