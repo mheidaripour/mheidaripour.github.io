@@ -6,7 +6,7 @@
 
 .event-sidebar {
     padding: 1.25rem 0.75rem 0;
-    font: 0.9375rem/1.45 'Computer Modern', Georgia, serif;
+    font: 0.875rem/1.45 'Computer Modern', Georgia, serif;
 }
 
 .event-sidebar a {
@@ -27,7 +27,7 @@
 .event-sidebar-heading {
     display: block;
     width: fit-content;
-    font-size: 1.25rem;
+    font-size: 1.125rem;
     font-weight: 700;
     line-height: 1.2;
 }
@@ -92,7 +92,9 @@
     }
 
     .home-page-layout .event-sidebar {
-        margin-inline-start: -0.5rem;
+        position: relative;
+        /* Use the extra space outside the centered homepage on wider screens. */
+        inset-inline-start: calc(-0.5rem - clamp(0rem, (100vw - 81rem) / 2, 3rem));
         padding-top: var(--profile-heading-offset, 1.5rem);
     }
 
@@ -103,11 +105,5 @@
     .event-page-layout > main {
         margin-inline: 0;
         padding-top: 1.5rem;
-    }
-}
-
-@media (min-width: 83rem) {
-    .home-page-layout .event-sidebar {
-        margin-inline-start: -1.5rem;
     }
 }
