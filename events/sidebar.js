@@ -56,4 +56,17 @@
     }
 
     sidebar.append(groups);
+
+    const profileHeading = document.querySelector(".home-page-layout main h1");
+    if (profileHeading) {
+        const alignSidebar = () => {
+            const offset = profileHeading.getBoundingClientRect().top - sidebar.getBoundingClientRect().top;
+            sidebar.style.setProperty("--profile-heading-offset", offset + "px");
+        };
+
+        const profileLayout = new ResizeObserver(alignSidebar);
+        profileLayout.observe(profileHeading.parentElement);
+        profileLayout.observe(profileHeading.closest(".row"));
+        alignSidebar();
+    }
 })();
