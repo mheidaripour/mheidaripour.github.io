@@ -56,7 +56,5 @@ temp/
 
 /old
 
-# Local events and blog drafts
-/events/
+# Local blog drafts
 /blog/
-/site-pages.css

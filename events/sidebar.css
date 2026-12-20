@@ -1,0 +1,88 @@
+.with-event-sidebar {
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 0.75rem;
+}
+
+.event-sidebar {
+    padding: 1.25rem 0.75rem 0;
+    font: 0.9375rem/1.45 'Computer Modern', Georgia, serif;
+}
+
+.event-sidebar a {
+    color: #195f96;
+    text-underline-offset: 0.12em;
+}
+
+.event-sidebar a:hover {
+    color: #123d61;
+}
+
+.event-sidebar a:focus-visible {
+    outline: 2px solid #195f96;
+    outline-offset: 3px;
+}
+
+.event-sidebar-heading {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.event-sidebar-groups {
+    display: none;
+}
+
+.event-sidebar-category {
+    margin: 0.875rem 0 0.25rem;
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+.event-sidebar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.event-sidebar li {
+    margin-bottom: 0.3rem;
+}
+
+.event-sidebar [aria-current="page"] {
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+.event-archive-list {
+    padding: 0;
+    list-style: none;
+}
+
+.event-archive-list li {
+    margin-bottom: 0.5rem;
+}
+
+.event-page-layout > main {
+    padding: 1.25rem 0.75rem 3rem;
+}
+
+@media (min-width: 64rem) {
+    .with-event-sidebar {
+        display: grid;
+        grid-template-columns: 13rem minmax(0, 1fr);
+        gap: 1.25rem;
+    }
+
+    .event-sidebar {
+        padding-top: 1.5rem;
+    }
+
+    .event-sidebar-groups {
+        display: block;
+    }
+
+    .event-page-layout > main {
+        margin-inline: 0;
+        padding-top: 1.5rem;
+    }
+}
