@@ -93,9 +93,9 @@
 
     .home-page-layout .event-sidebar {
         position: relative;
-        /* Use the extra space outside the centered homepage on wider screens. */
-        inset-inline-start: calc(-0.5rem - clamp(0rem, (100vw - 81rem) / 2, 3rem));
-        padding-top: var(--profile-heading-offset, 1.5rem);
+        /* Cap the left shift at the space available outside the centered homepage. */
+        inset-inline-start: calc(-0.5rem - clamp(0rem, (100vw - 81rem) / 2, 3rem + 1in));
+        padding-top: calc(var(--profile-heading-offset, 1.5rem) + 0.5in);
     }
 
     .event-sidebar-groups {
