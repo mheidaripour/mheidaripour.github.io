@@ -10,4 +10,4 @@ Open `events/index.html` to browse the archive. Each event has its own folder wi
 
 To add an event, copy an existing event folder and update its page. Add a link in the matching category in `events/index.html` and add the folder name and short title under the same category in `events/sidebar.js`.
 
-The multicultural event title and date, undergraduate panel date, and full itinerary for the trip toward New York can be filled in from personal notes. The UConn meetup entry uses the year only, and the SRNL research gathering entry uses the month listed on the homepage.
+The multicultural event title and date and the undergraduate panel date can be filled in from personal notes. The UConn meetup entry uses the year only, and the SRNL research gathering entry uses the month listed on the homepage.

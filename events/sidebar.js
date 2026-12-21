@@ -20,8 +20,13 @@
             ["undergraduate-panel-augusta", "Undergraduate Panel"],
         ]],
         ["Research and campus visits", [
+            ["purdue-university-2026", "Purdue University"],
             ["uconn-research-meetup-2025", "UConn Research Meetup"],
-            ["university-visits-toward-new-york", "University Visits on the Way to New York"],
+            ["princeton-university-2025", "Princeton University"],
+            ["nc-state-university-2025", "North Carolina State University"],
+            ["stanford-university-2024", "Stanford University"],
+            ["uc-berkeley-2024", "UC Berkeley"],
+            ["georgia-tech-2024", "Georgia Tech"],
         ]],
     ];
 
